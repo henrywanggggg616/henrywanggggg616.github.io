@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Haocheng (Henry) Wang</title>
+  <style>
+    .paper { fill: #F1F2EE; }
+    .ink { fill: #17191A; }
+    .mark { fill: #7B2D26; }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #191C1D; }
+      .ink { fill: #DDE0D9; }
+      .mark { fill: #A04A40; }
+    }
+  </style>
+  <rect class="paper" width="64" height="64" rx="10"/>
+  <path class="ink" d="M13 10h8v18h22v8H21v18h-8z"/>
+  <path class="mark" d="M43 10h8v44h-8z"/>
+</svg>
